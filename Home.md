@@ -1,5 +1,5 @@
-Welcome to the firstnamesbe wiki!
+## Welcome to the firstnamesbe wiki!
 
-This is an R package
+This is an _R package_
 
 * that facilitates
